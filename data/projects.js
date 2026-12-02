@@ -83,4 +83,48 @@ export const projects = [
       "Let users create their own custom workouts.",
     ],
   },
+
+  {
+    id: "salonbook",
+    name: "SalonBook",
+    tagline: "Full-stack salon service and appointment booking platform",
+    image: "/projects/salonbook.png",
+    description:
+      "SalonBook is a full-stack salon booking platform where customers can explore services, search and filter by category, book appointments by selecting dates and time slots, track booking status, and make secure online payments through Stripe. It also provides separate customer and admin dashboards. Admins can manage services, appointments, customers, and payments with role-based access control.",
+
+    techStack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB Atlas",
+      "Better Auth",
+      "JWT",
+      "Jose",
+      "Stripe",
+      "REST API",
+      "ImgBB",
+    ],
+
+    liveLink: "https://salonbook-client-rust.vercel.app/",
+    githubLink: "https://github.com/umme-ayman29/salonbook-client",
+
+    challenges: [
+      "Implementing secure authentication with email/password and Google login, along with role-based access control for customers and admins.",
+      "Preventing duplicate appointment bookings for the same service and time slot.",
+      "Integrating Stripe Checkout and verifying webhook events before updating payment status.",
+      "Managing customer and admin permissions with server-side role verification.",
+      "Connecting the Next.js frontend with the Express.js REST API and MongoDB Atlas.",
+    ],
+
+    future: [
+      "Add appointment reminders through email and notifications.",
+      "Add customer reviews and ratings for salon services.",
+      "Introduce more advanced appointment scheduling and availability management.",
+      "Add booking history and analytics for customers and admins.",
+    ],
+  },
+
 ];
